@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Space</title>
+  <link rel="icon" href="./images/mars bg.png">
+  <link rel="stylesheet" href="style.css">
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Satisfy&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Marcellus&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Satisfy&display=swap" rel="stylesheet">
+ <style>
+    .rotate {
+      width: 300px;
+      height: 300px;
+      animation: spin 5s linear infinite; /* rotate every 5s */
+    }
+
+    @keyframes spin {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+        .parallaxt {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    h1.h1t {
+      font-size: 150px;
+      margin-top: -200px;
+    }
+
+    ul.ult {
+      opacity: 0;
+      transform: translateY(50px);
+      transition: opacity 1s ease, transform 1s ease;
+    }
+
+    ul.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+
+<!-- Sticky Navbar -->
+<nav class="navbar">
+  <div class="nav-left"> <a href="#parallax1">Space</a> </div>
+  <ul class="nav-center" style="padding-left: 1000px;">
+    <li><a href="#about">About</a></li>
+    <li><a href="#inn">Inner Space</a></li>
+    <li><a href="#out">Outer Space</a></li>
+  </ul>
+</nav>
+
+
+
+<section class="parallax " id="parallax1">
+  <div class="contenttt">
+    <h2 id="textt">Planets</h2>
+        <a href="#ttt" id="btn">Explore</a>
+
+    <div class=" pic flex justify-center">
+      <img src="./images/freepik__adjust__71049.png" alt="" id="front" class="w-190">
+      <img src="./images/freepik__background__71050.png" alt="" id="front" class="w-190">
+    </div>
+  </div>
+</section>
+<!-- Sticky Planet Tabs Section -->
+<div class="md:flex mt-10 sticky top-0 z-50 bg-white shadow-md">
+  <!-- Tabs -->
+  <ul class="flex flex-wrap md:flex-col space-x-2 md:space-x-0 md:space-y-2 text-sm font-medium text-black  p-3" style="margin-top: 200px; gap: 20px; margin-left: 8px;">
+    <li>
+      <a href="#inn" class="block px-4 py-2 bg-white text-black rounded-md">Mercury</a>
+    </li>
+    <li>
+      <a href="#venus" class="block px-4 py-2 bg-white rounded-md ">Venus</a>
+    </li>
+    <li>
+      <a href="#earth" class="block px-4 py-2 bg-white rounded-md ">Earth</a>
+    </li>
+    <li>
+      <a href="#mars" class="block px-4 py-2 bg-white rounded-md ">Mars</a>
+    </li>
+    <li>
+      <a href="#out" class="block px-4 py-2 bg-white rounded-md ">Jupiter</a>
+    </li>
+    <li>
+      <a href="#saturn" class="block px-4 py-2 bg-white rounded-md ">Saturn</a>
+    </li>
+    <li>
+      <a href="#uranus" class="block px-4 py-2 bg-white rounded-md ">Uranus</a>
+    </li>
+    <li>
+      <a href="#neptune" class="block px-4 py-2 bg-white rounded-md ">Neptune</a>
+    </li>
+  </ul>
+
+</div>
+
+
+
+
+
+
+<section id="ttt" class="parallax relative">
+  <div class="text-section relative" id="about">
+    <!-- Background image -->
+    <img src="./images/galaxy-night-landscape.jpg" alt="" class="w-full h-auto " style="margin-top: -63px;">
+
+    <!-- Overlay text on top of image -->
+    <div class="absolute inset-0 flex flex-col  items-center text-white" style="padding-top: 50px;">
+      <h2 class="text-5xl font-bold mb-6" style="padding-bottom: 50px;">About Planets</h2>
+      <p class="text-2xl text-justify max-w-6xl  ">
+        The Solar System is made up of eight planets that orbit around the Sun, each with unique features.
+        The four inner planets Mercury, Venus, Earth, and Mars are small, rocky worlds called terrestrial planets.
+        Beyond them lie the giant planets: Jupiter and Saturn, known as gas giants, and Uranus and Neptune,
+        called ice giants because of their icy compositions. While Mercury is the smallest and closest to the Sun,
+        Jupiter is the largest, with a powerful magnetic field and dozens of moons. Earth is the only known planet
+        to support life, and Mars is a prime candidate for future human exploration. Venus has a thick, scorching
+        atmosphere, and Saturn is famous for its beautiful rings. Uranus tilts dramatically on its side, while Neptune
+        is known for its deep blue color and fierce winds. Together, these planets showcase the incredible diversity
+        of worlds within our Solar System.
+      </p>
+      <div class="flex gap-35">
+      <button type="button" class="btn" onclick="location.href='#inn'">
+  <strong>INNER SPACE</strong>
+  <div id="container-stars">
+    <div id="stars"></div>
+  </div>
+  <div id="glow">
+    <div class="circle"></div>
+    <div class="circle"></div>
+  </div>
+</button>
+
+<button type="button" class="btn" onclick="location.href='#out'">
+  <strong>OUTER SPACE</strong>
+  <div id="container-stars">
+    <div id="stars"></div>
+  </div>
+  <div id="glow">
+    <div class="circle"></div>
+    <div class="circle"></div>
+  </div>
+</button>
+
+</div>
+
+    </div>
+  </div>
+</section>
+
+
+  <section class="parallax parallax2" >
+    <div class="content" id="inn">
+      <span class="para-text" text="Mercury">Mercury</span>
+      <img src="./images/mercury-removebg-preview.png" alt="" class="imaa">
+      <ul class="" style="margin-top: 250px;">
+        <li>Closest planet to the Sun.</li>
+        <li>Smallest planet in the Solar System.</li>
+        <li>Very thin atmosphere, extreme temperatures (hot days, freezing nights).</li>
+        <li>No moons.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="parallax parallax3">
+      <h1 class="earth" style="margin-top: -450px;">Venus</h1>
+          <div class="content" id="venus">
+
+      <ul class="" style="margin-left: -500px; ">
+        <li>Similar in size to Earth but with a thick carbon dioxide atmosphere.</li>
+        <li>Hottest planet due to the greenhouse effect (surface ~465°C).</li>
+        <li>Spins backwards compared to most planets (retrograde rotation).</li>
+        <li>No moons.</li>
+      </ul>
+
+    </div>
+  </section>
+  <section class="pa parallax4">
+      <h1 class="earth" style="margin-right: 50px;" >Earth</h1>
+          <div class="content" id="earth">
+
+      <div class="section-banner">
+  <div id="star-1">
+    <div class="curved-corner-star">
+      <div id="curved-corner-bottomright"></div>
+      <div id="curved-corner-bottomleft"></div>
+    </div>
+    <div class="curved-corner-star">
+      <div id="curved-corner-topright"></div>
+      <div id="curved-corner-topleft"></div>
+    </div>
+  </div>
+
+  <div id="star-2">
+    <div class="curved-corner-star">
+      <div id="curved-corner-bottomright"></div>
+      <div id="curved-corner-bottomleft"></div>
+    </div>
+    <div class="curved-corner-star">
+      <div id="curved-corner-topright"></div>
+      <div id="curved-corner-topleft"></div>
+    </div>
+  </div>
+
+  <div id="star-3">
+    <div class="curved-corner-star">
+      <div id="curved-corner-bottomright"></div>
+      <div id="curved-corner-bottomleft"></div>
+    </div>
+    <div class="curved-corner-star">
+      <div id="curved-corner-topright"></div>
+      <div id="curved-corner-topleft"></div>
+    </div>
+  </div>
+
+  <div id="star-4">
+    <div class="curved-corner-star">
+      <div id="curved-corner-bottomright"></div>
+      <div id="curved-corner-bottomleft"></div>
+    </div>
+    <div class="curved-corner-star">
+      <div id="curved-corner-topright"></div>
+      <div id="curved-corner-topleft"></div>
+    </div>
+  </div>
+
+  <div id="star-5">
+    <div class="curved-corner-star">
+      <div id="curved-corner-bottomright"></div>
+      <div id="curved-corner-bottomleft"></div>
+    </div>
+    <div class="curved-corner-star">
+      <div id="curved-corner-topright"></div>
+      <div id="curved-corner-topleft"></div>
+    </div>
+  </div>
+
+  <div id="star-6">
+    <div class="curved-corner-star">
+      <div id="curved-corner-bottomright"></div>
+      <div id="curved-corner-bottomleft"></div>
+    </div>
+    <div class="curved-corner-star">
+      <div id="curved-corner-topright"></div>
+      <div id="curved-corner-topleft"></div>
+    </div>
+  </div>
+
+  <div id="star-7">
+    <div class="curved-corner-star">
+      <div id="curved-corner-bottomright"></div>
+      <div id="curved-corner-bottomleft"></div>
+    </div>
+    <div class="curved-corner-star">
+      <div id="curved-corner-topright"></div>
+      <div id="curved-corner-topleft"></div>
+    </div>
+  </div>
+</div>
+
+            <ul style="margin-right: -900px;">
+        <li>Our home planet, the only known planet with life.</li>
+        <li>Has liquid water, oxygen-rich atmosphere.</li>
+        <li>Active geology (volcanoes, tectonic plates).</li>
+                <li>One moon.</li>
+
+      </ul>
+    </div>
+  </section>
+  <section class="parallax parallax5">
+    <div class="content" id="mars">
+        <span class="para-text" text="Mars" style="margin-top: -30px; margin-left: 40px;">Mars</span>
+      <img src="./images/mars bg.png" alt="" class="imgg">
+            <ul class="" style="margin-bottom: -350px;">
+        <li>Known as the "Red Planet" (due to iron oxide dust).</li>
+        <li>Thin atmosphere (mostly CO₂).</li>
+        <li>Has the tallest volcano (Olympus Mons) and deepest canyon (Valles Marineris).</li>
+        <li>Two small moons: Phobos and Deimos.</li>
+        <li>A major target for space exploration and possible human colonization.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="parallax parallax6">
+    <div class="content" id="out">
+         <span class="para-text" text="Jupiter" style="margin-top: -30px; margin-left: 40px;">Jupiter</span>
+      <img src="./images/Jupiter bg.png" alt="" class="rotate">
+      <ul style="margin-bottom: -390px; text-shadow: 5px 3px 4px black;">
+        <li>Largest planet in the Solar System.</li>
+        <li>Mostly hydrogen and helium.</li>
+        <li>Famous for the Great Red Spot (a giant storm).</li>
+        <li>At least 95 moons, including Ganymede (the largest moon in the Solar System).</li>
+        <li>Has faint rings.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="parallax parallax7">
+    <div class="content" id="saturn">
+      <h1 class="" style="font-size: 150px; margin-top: -400px;">Saturn</h1>
+            <ul>
+        <li>Known for its spectacular ring system (made of ice and rock).</li>
+        <li>Second largest planet.</li>
+        <li>Atmosphere mostly hydrogen and helium.<li>
+        <li>At least 146 moons, including Titan (larger than Mercury, has lakes of liquid methane).</li>
+      </ul>
+    </div>
+  </section>
+  
+<section class="parallaxt parallax parallax8">
+    <div class="content" id="uranus">
+      <h1 class="h1t">Uranus</h1>
+      <ul class="ult" id="uranus-info" style="margin-bottom: -200px;">
+        <li>An “Ice Giant” with methane in its atmosphere (gives it a blue-green color).</li>
+        <li>Rotates on its side (almost 98° tilt).</li>
+        <li>Has faint rings.</li>
+        <li>27 known moons.</li>
+      </ul>
+    </div>
+  </section>
+
+  <script>
+    const ul = document.getElementById("uranus-info");
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          ul.classList.add("show");
+        } else {
+          ul.classList.remove("show");
+        }
+      });
+    }, { threshold: 0.55 }); // triggers when 25% of the section is visible
+
+    observer.observe(ul);
+  </script>
+    <section class="parallax parallax9">
+    <div class="content" id="neptune">
+      <span class="para-text" text="Neptune" style="margin-left: -700px;"></span>
+      <img src="./images/rmneptune.png" alt="" class="imagee">
+      <ul class="" style="margin-top: 350px;">
+        <li>Farthest known planet from the Sun.</li>
+        <li>Deep blue in color due to methane.</li>
+        <li>Has the strongest winds in the Solar System.</li>
+        <li>14 moons, including Triton (geysers of nitrogen).</li>
+      </ul>
+    </div>
+  </section>
+
+
+
+
+</body>
+</html>
+
+
